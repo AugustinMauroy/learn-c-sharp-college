@@ -1,14 +1,24 @@
 namespace Atelier4
 {
-    public class Insitution
+    public class Institution
     {
         private string nom;
         private int codePostal;
 
-        public Insitution(string nom, int codePostal)
+        public Institution(string nom, int codePostal)
         {
             this.nom = nom;
             this.codePostal = codePostal;
+        }
+
+        public string GetNom()
+        {
+            return nom;
+        }
+
+        public int GetCodePostal()
+        {
+            return codePostal;
         }
     }
 }

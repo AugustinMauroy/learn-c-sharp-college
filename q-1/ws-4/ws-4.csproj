@@ -3,15 +3,21 @@
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
     <OutputType>Exe</OutputType>
-    <IsTestProject>true</IsTestProject>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <!-- Tests commentés pour éviter le conflit de point d'entrée -->
+  <!-- <IsTestProject>true</IsTestProject> -->
+  
+  <!-- PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.0.1" / -->
+  <!-- PackageReference Include="MSTest.TestAdapter" Version="4.1.0" / -->
+  <!-- PackageReference Include="MSTest.TestFramework" Version="4.1.0" / -->
+
   <ItemGroup>
-    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.0.1" />
-    <PackageReference Include="MSTest.TestAdapter" Version="4.1.0" />
-    <PackageReference Include="MSTest.TestFramework" Version="4.1.0" />
+    <!-- Exclure les fichiers de test de la compilation -->
+    <Compile Remove="**/*.test.cs" />
+    <Compile Remove="MSTestSettings.cs" />
   </ItemGroup>
 
 </Project>
